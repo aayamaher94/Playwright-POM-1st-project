@@ -1,0 +1,9 @@
+{
+    "userRoleESS": "ESS",
+    "userRoleAdmin": "Admin",
+    "employeeName": "John Doe",
+    "statusEnabled": "Enabled",
+    "statusDisabled": "Disabled",
+    "password": "test1234",
+    "invalidPassword": "tet123"
+    }
